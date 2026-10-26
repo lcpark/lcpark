@@ -1,10 +1,7 @@
-- 👋 Hi, I’m @lcpark
-- I'm learning to code and using GitHub to share what I learn.
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me...
+## Hi, I'm Lauren 👋
 
-<!---
-lcpark/lcpark is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm a Computer Science and Mathematics undergraduate at Stanford University, interested in machine learning, AI research, and software engineering.
+
+I've worked on child-speech recognition and phonological-process evaluation, explainable AI, and machine learning projects.
+
+Currently exploring software engineering and ML opportunities.
